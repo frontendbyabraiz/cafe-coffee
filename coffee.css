@@ -1,0 +1,186 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#back {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+
+    background: rgba(0, 0, 0, 0.15);
+    /* slight transparent black */
+    backdrop-filter: blur(8px);
+    /* glass effect */
+    -webkit-backdrop-filter: blur(8px);
+
+    padding: 15px 0;
+}
+
+
+.nav-item {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.nav-item a {
+    color: white;
+}
+
+.nav-item a:hover {
+    background-color: brown;
+    color: white;
+    padding: 5px;
+    border-radius: 30px;
+}
+
+.butt {
+    background-color: brown;
+    border-radius: 30px;
+    padding: 10px 20px;
+    border: none;
+    box-shadow: 5px 5px 10px black;
+    font-weight: bold;
+    font-size: 15px;
+    color: white;
+    text-decoration: none;
+}
+
+.butt:hover {
+    background-color: white;
+    color: brown;
+}
+
+.banner {
+    min-height: 100vh;
+    background: linear-gradient(rgba(41, 7, 7, 0.8), rgba(41, 7, 7, 0.8)),
+        url('coffee-beans-top-view-background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+.container-detail {
+    width: 40%;
+}
+
+.container-detail h1 {
+    font-size: 65px;
+    color: brown;
+}
+
+.container-detail button {
+    margin-top: 10px;
+}
+
+.container-img {
+    width: 40%;
+}
+
+.container-img img {
+    width: 100%;
+}
+
+.explore {
+    text-align: center;
+    font-size: 45px;
+    color: brown;
+    margin-top: 20px;
+}
+
+
+
+
+.card-img-top {
+    height: 250px;
+    object-fit: cover;
+}
+
+.card h5 {
+    color: brown;
+}
+
+.para {
+    font-weight: bold;
+}
+
+#pop {
+    height: 550px;
+}
+
+.about {
+    color: brown;
+    font-weight: bold;
+}
+
+
+#card {
+    transition: all 0.3s ease;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+}
+
+
+#card:hover {
+    transform: translateY(-10px) scale(1.03);
+    background-color: #f3ebe3;
+}
+
+#card {
+    margin-bottom: 40px;
+}
+
+#navbar-brand {
+    font-size: 40px;
+    color: white;
+}
+
+.display-3,
+.display-5 {
+    color: white;
+}
+
+#footer {
+    margin-top: 100px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+#footer i {
+    font-size: 30px;
+}
+
+#footer p {
+    color: rgb(185, 173, 173);
+}
+
+#footer1 {
+    background-color: brown;
+    padding: 20px;
+}
+
+@media (max-width: 991px) {
+
+    .navbar-collapse {
+        text-align: center;
+        background: rgba(0, 0, 0, 0.8);
+        padding: 20px;
+        border-radius: 10px;
+        margin-top: 10px;
+    }
+
+    .navbar-nav {
+        gap: 10px !important;
+    }
+
+    .butt {
+        display: block;
+        margin: 20px auto 0;
+    }
+}
